@@ -1,14 +1,14 @@
-# Website Details
+# Dapp Site Details
 
-The [user story](https://hackmd.io/@kitblake/By32B4Amt) envisions Emmy going to the DeFi site to get a bridge loan. The fictitious site is similar to Aave or Nexo and would have multiple tabs for Deposit, Borrow, Dashboard, About, etc.
+The [user story](https://hackmd.io/@kitblake/By32B4Amt) envisions Emmy going to a DeFi site to get a bridge loan. This fictitious site is similar to [Aave](https://app.aave.com/borrow) or [Nexo](https://platform.nexo.io/) and would have multiple tabs for Deposit, Borrow, Dashboard, About, etc.
 
-We can use the website’s Home page to display info about our project. Perhaps we’ll put team info on the About page.
+We can use the Dapp site’s Home page to display info about our project. Perhaps we’ll put team info on the About page.
 
-Anyway, Emmy goes to the Borrow page. She already has an account (which avoids the need to do KYC) and assuming she has Metamask in her browser she’ll connect with web3. This is something we could do for real or we could fake it and have static HTML with a ‘connected wallet’ in the upper right corner.
+Emmy goes to the Borrow page. She already has an account (which avoids the need to do KYC) and assuming she has Metamask in her browser she’ll connect with web3. This is something we could do for real or we could fake it and have static HTML with a ‘connected wallet’ in the upper right corner.
 
 So she’s already identified and the Dapp therefore has her identity info like name and wallet address.
 
-In the story she fills out a form to request the loan. Some of the form fields are prefilled with her identity info while others need filling:
+In the story she fills out a form to request the loan. Some of the form fields are prefilled with her id info while others need filling:
 > She picked a currency, filled in a loan amount, a duration, and under collateral type she chose “Salary anchor”. She input the Token ID from her salary NFT.
 
 So the form fields are:
