@@ -17,12 +17,12 @@ So the form fields are:
 - Currency [select list: DAI, GUSD, SUSD, TUSD, USDC,  ?]
 - Duration [select list: 1 week, 2 weeks, 1 month, custom]
 - Collateral type [select list: Cryptocurrency, Salary anchor, Securities, Real estate]
-  - The following fields are conditional on the collateral type:
-  - Token ID [string]
+  - The following fields are conditional on the chosen collateral type:
+    - Token ID [string]
 - Submit button [value: Request Loan]
 
 After she submits the form the site comes back with an offer, including Terms & Conditions:
-> Your loan is ready! Please carefully review the terms of our contract.
+> Your loan is ready! Please carefully review the terms of our contract.<br/>
 > Then choose the Proceed (or Modify) button.
 
 When she hits _Proceed_ she’ll be prompted to sign the deal with her wallet. Again, this is something we could implement for real or work around it by doing another pseudo form submission.
