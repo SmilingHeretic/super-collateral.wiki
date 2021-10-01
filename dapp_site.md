@@ -21,7 +21,7 @@ So the form fields are:
   - Token ID [string]
 - Submit button [value: Request Loan]
 
-After she submits the form the site comes back with an offer, including Terms & Conditions.
+After she submits the form the site comes back with an offer, including Terms & Conditions:
 > Your loan is ready! Please carefully review the terms of our contract.
 > Then choose the Proceed (or Modify) button.
 
